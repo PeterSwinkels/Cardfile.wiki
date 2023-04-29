@@ -1,0 +1,1 @@
+This repository contains a heavily cleaned and bug-fixed Cardfile manager I wrote back in 1996 using QBasic.
